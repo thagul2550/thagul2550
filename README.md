@@ -121,3 +121,14 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:2563eb,100:312e81&height=110&section=footer" width="100%" alt="Decorative workspace footer" />
 
 </div>
+
+
+<div align="center">
+
+### 🏅 MILESTONE PATCHES
+
+<img src="https://img.shields.io/badge/CAI_Camp_Gen_7-Best_Innovation-7c3aed?style=for-the-badge&labelColor=172554" alt="CAI Camp Gen 7 — Best Innovation Award" />
+<img src="https://img.shields.io/badge/AI_Hack_Thailand_2026-AUC_Top_10-0891b2?style=for-the-badge&labelColor=172554" alt="AI Hack Thailand 2026 — AUC Leaderboard Top 10" />
+<img src="https://img.shields.io/badge/Super_AI_Engineer_S6-Foundation_AI-2563eb?style=for-the-badge&labelColor=172554" alt="Super AI Engineer Season 6 — Foundation AI" />
+
+</div>
