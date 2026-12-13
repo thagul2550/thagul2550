@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,35:312e81,70:2563eb,100:06b6d4&height=240&section=header&text=THAGUL%20NANTASUWAN&fontSize=38&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=building%20small%20things%20with%20big%20curiosity&descAlignY=60&descSize=16" width="100%" alt="Thagul Nantasuwan — code, AI and creative projects" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,35:312e81,70:2563eb,100:06b6d4&height=240&section=header&text=CODE%20%2B%20AI%20%2B%20IDEAS&fontSize=32&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=curiosity%20in%20progress%20%7C%20always%20building&descAlignY=60&descSize=16" width="100%" alt="Code, AI and creative projects" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1100&color=38BDF8&center=true&vCenter=true&width=520&lines=Computer+Engineering+student;Exploring+AI+%26+software;Currently+debugging+something+interesting" alt="Animated intro" />
 
