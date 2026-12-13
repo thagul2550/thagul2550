@@ -1,15 +1,21 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,35:312e81,70:2563eb,100:06b6d4&height=240&section=header&text=CODE%20%2B%20AI%20%2B%20IDEAS&fontSize=32&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=curiosity%20in%20progress%20%7C%20always%20building&descAlignY=60&descSize=16" width="100%" alt="Code, AI and creative projects" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080b1a,25:172554,55:4f46e5,100:06b6d4&height=220&section=header&text=MY%20WORKSPACE&fontSize=36&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=ideas%20in%20progress%20%E2%80%A2%20projects%20on%20the%20desk&descAlignY=61&descSize=15" width="100%" alt="My Workspace" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1100&color=38BDF8&center=true&vCenter=true&width=520&lines=Computer+Engineering+student;Exploring+AI+%26+software;Currently+debugging+something+interesting" alt="Animated intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1100&color=67E8F9&center=true&vCenter=true&width=560&lines=Computer+Engineering+student;Exploring+AI+%26+software;Building%2C+testing%2C+learning" alt="Workspace status" />
 
 <br/>
+
+<img src="https://img.shields.io/badge/🧪_AI_LAB-exploring-172554?style=for-the-badge&labelColor=312e81" alt="AI Lab" />
+<img src="https://img.shields.io/badge/⌘_CODE_DESK-building-172554?style=for-the-badge&labelColor=2563eb" alt="Code Desk" />
+<img src="https://img.shields.io/badge/☕_DEBUG_CORNER-open-172554?style=for-the-badge&labelColor=0891b2" alt="Debug Corner" />
+
+<br/><br/>
 
 <a href="https://thagul2550.github.io"><img src="https://img.shields.io/badge/🌐_PORTFOLIO-111827?style=for-the-badge&labelColor=312e81" alt="Portfolio" /></a>
 <a href="https://github.com/thagul2550?tab=repositories"><img src="https://img.shields.io/badge/🧩_PROJECTS-111827?style=for-the-badge&labelColor=2563eb" alt="Projects" /></a>
 <a href="mailto:thagul2550@gmail.com"><img src="https://img.shields.io/badge/✉️_SAY_HI-111827?style=for-the-badge&labelColor=0891b2" alt="Say hi" /></a>
-<img src="https://komarev.com/ghpvc/?username=thagul2550&style=for-the-badge&color=312e81&label=PROFILE+VISITS" alt="Profile visits" />
+<img src="https://komarev.com/ghpvc/?username=thagul2550&style=for-the-badge&color=312e81&label=VISITORS" alt="Profile visits" />
 
 </div>
 
@@ -17,10 +23,10 @@
 
 <div align="center">
 
-### 🪐 HELLO, INTERNET
+### 🪐 A LITTLE ABOUT THIS DESK
 
 > **Curious mind. Too many tabs. Always building something.**
-> 
+>
 > I study Computer Engineering at Chulalongkorn University and like exploring how software and AI can turn an idea into something people can use.
 
 </div>
@@ -39,7 +45,7 @@
 </td>
 <td width="50%" valign="top">
 
-### 🧰 TOOLBOX
+### 🧰 ON THE DESK
 
 <img src="https://skillicons.dev/icons?i=python,cpp,cs,ts,angular,flask,git,github&theme=dark" alt="Python, C++, C sharp, TypeScript, Angular, Flask, Git and GitHub" />
 
@@ -53,9 +59,9 @@
 
 <div align="center">
 
-## ✨ PROJECT ARCADE
+## ✨ PROJECT WORKBENCH
 
-*Pick a door. There’s probably a README inside.*
+*Some things I’ve been building, learning from, and tinkering with.*
 
 </div>
 
@@ -63,7 +69,7 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/thagul2550/test-smith"><img src="https://github-readme-stats.vercel.app/api/pin/?username=thagul2550&repo=test-smith&theme=tokyonight&hide_border=true" alt="TestSmith repository card" /></a>
-<br/>🧩 **TestSmith · Tagger** — My Tagger component is part of SearchSmith, the search subsystem within the TestSmith team project.
+<br/>🧩 **TestSmith · Tagger** — The Tagger component sits inside SearchSmith, the search subsystem in the TestSmith project.
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/thagul2550/cai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=thagul2550&repo=cai&theme=tokyonight&hide_border=true" alt="CAI repository card" /></a>
@@ -97,7 +103,7 @@
 
 <img src="https://github-profile-trophy.vercel.app/?username=thagul2550&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6" width="95%" alt="GitHub trophies" />
 
-## 📡 SIGNAL FROM THE GITHUB UNIVERSE
+## 📡 GITHUB SIGNALS
 
 <img src="https://github-readme-stats.vercel.app/api?username=thagul2550&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" height="165" alt="GitHub stats" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=thagul2550&layout=compact&hide_border=true&theme=tokyonight&langs_count=6" height="165" alt="Top languages" />
@@ -108,10 +114,10 @@
 
 <div align="center">
 
-### 🌙 Thanks for stopping by
+### 🌙 THANKS FOR VISITING MY WORKSPACE
 
 *Made with curiosity, late-night tabs, and probably another cup of tea.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:2563eb,100:312e81&height=100&section=footer" width="100%" alt="Decorative blue footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:2563eb,100:312e81&height=110&section=footer" width="100%" alt="Decorative workspace footer" />
 
 </div>
